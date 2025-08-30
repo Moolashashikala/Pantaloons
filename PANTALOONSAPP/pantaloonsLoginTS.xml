@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+	<listeners>
+		<listener class-name="listenersUtility.ListenersImplementationClass2" />
+	</listeners>
+	<test thread-count="5" name="Test">
+		<classes>
+			
+			<class
+				name="adityaBirla.PANTALOONSAPP.Wishlist.AddProductToWishlistTest" />
+			<class
+				name="adityaBirla.PANTALOONS.MyAccount.ApplyCouponForProductTest" />
+			<class
+				name="adityaBirla.PANTALOONS.CheckOut.AddToCartAndCheckoutTest" />
+			<class
+				name="adityaBirla.PANTALOONS.MyAccount.AddNewAddressTest" />
+				
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

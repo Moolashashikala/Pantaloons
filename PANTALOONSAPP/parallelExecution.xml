@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="ParallelSuite" parallel="tests" thread-count="2">
+	<test thread-count="2" name="TestRunner">
+		<classes>
+			<class name="adityaBirla.PANTALOONS.storeLocator.StoreLocatorTest" />
+			<class name="adityaBirla.PANTALOONS.ContactUs.ContactSupportTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+</suite> <!--
+Suite -->
